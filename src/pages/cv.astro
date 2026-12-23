@@ -2,7 +2,6 @@
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
 
-
 const works = [
   {
     year: "2026",
@@ -47,10 +46,9 @@ const performance = [
     title: "Maros Foto",
     text: "Protagonist",
     festivals: [
-      "Dok-Leipzig 2026, World Premiere",
-      ,
+      "DOK Leipzig 2026 — World Premiere",
     ],
-    },
+  },
   {
     year: "2026",
     title: "Why Hasn't Everything Disappeared Yet",
@@ -138,24 +136,7 @@ const education = [
         animation, installation, and moving image.
       </p>
 
-      <section>
-        <h1>Education</h1>
-
-        <div class="list">
-          {
-            education.map((item) => (
-              <div class="entry">
-                <span class="year">{item.year}</span>
-
-                <div>
-                  <p class="entry-title">{item.title}</p>
-                  <p class="secondary">{item.text}</p>
-                </div>
-              </div>
-            ))
-          }
-        </div>
-      </section>
+      <!-- SELECTED WORKS -->
 
       <section>
         <h1>Selected Works</h1>
@@ -175,6 +156,8 @@ const education = [
           }
         </div>
       </section>
+
+      <!-- FILM & PERFORMANCE -->
 
       <section>
         <h1>Film &amp; Performance</h1>
@@ -220,6 +203,28 @@ const education = [
           }
         </div>
       </section>
+
+      <!-- EDUCATION -->
+
+      <section>
+        <h1>Education</h1>
+
+        <div class="list">
+          {
+            education.map((item) => (
+              <div class="entry">
+                <span class="year">{item.year}</span>
+
+                <div>
+                  <p class="entry-title">{item.title}</p>
+                  <p class="secondary">{item.text}</p>
+                </div>
+              </div>
+            ))
+          }
+        </div>
+      </section>
+
     </main>
 
     <div class="footer-container">
